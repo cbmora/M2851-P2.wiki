@@ -1,5 +1,5 @@
 # Practica 2 
-## Limpieza y validacion de datos
+## Integración, limpieza, validación y análisis de datos
 
 Carmen B. Mora Gonzalez de la Huebra
 
